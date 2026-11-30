@@ -1,0 +1,3 @@
+# comment
+warning_threshold 2.0
+critical_threshold=10.0

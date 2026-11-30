@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.20)
+project(week1 CXX)
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+add_compile_options(-Wall -Wextra -g -fsanitize=address,undefined)
+add_link_options(-fsanitize=address,undefined)
+add_executable(sensor main.cpp sensor.cpp config config.cpp)
