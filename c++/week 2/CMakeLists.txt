@@ -1,0 +1,11 @@
+cmake_minimum_required(VERSION 3.20)
+project(week1 CXX)
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+add_compile_options(-Wall -Wextra -g -fsanitize=address,undefined)
+add_link_options(-fsanitize=address,undefined)
+# add_executable(buffer_broken buffer_broken.cpp)
+
+# add_executable(buffer_fixed buffer_fixed.cpp)
+add_executable(ring_test ring_test.cpp)
+# add_executable(ring_bad_type ring_bad_type.cpp)
